@@ -1,0 +1,21 @@
+# Kandidat — Sincerely Not Sorry: A Housecat's One-Line Apology
+# Target final: 95-135 karakter, satu kalimat, POV kucing, tidak menyesal, punch di kata-kata terakhir.
+# Trope yang dihindari: sunbeam, thirsty, gravity, wash, warm spot, mug-on-edge.
+
+D01 (119 chars): Sorry about the coffee on your keyboard — my 3 a.m. zoomies had a flight plan, and your mug was standing on the runway.
+D02 (103 chars): I'm sorry your coffee's in the keyboard — the Caps Lock key kept shouting at me, so I drowned it first.
+D03 (131 chars): I'm sorry about the coffee on your keyboard — I only meant to sign my name across it in paw prints, and the mug volunteered as ink.
+D04 (129 chars): Sorry about the coffee on your keyboard — you ignored my 5 a.m. breakfast order, so I served the mug its eviction notice instead.
+D05 (158 chars): I'm sorry I knocked your coffee onto the keyboard — the mug was the only thing on your desk I hadn't already claimed, and a cat cannot leave a job unfinished.
+D06 (116 chars): Sorry about the coffee on your keyboard — your inbox was putting me to sleep, so I gave your emails something to do.
+D07 (122 chars): I'm sorry about the coffee in your keyboard — the mug kept blocking my view of the bird outside, so I removed the problem.
+D08 (119 chars): Sorry about the coffee on your keyboard — I was only checking whether your deadlines float, and the mug answered first.
+D09 (120 chars): I'm sorry your coffee's on the keyboard — the mug sat exactly where I sit at 9 a.m., so I filed a complaint with my paw.
+D10 (116 chars): Sorry about the coffee on your keyboard — the mug had been staring at me all morning, and I do not tolerate staring.
+D11 (123 chars): I'm sorry about the coffee on your keyboard — I meant to knock over your to-do list, but the mug got in the way of justice.
+D12 (117 chars): Sorry about the coffee on your keyboard — your 9 a.m. meeting was boring me, so I gave the keyboard a reason to rest.
+D13 (127 chars): I'm sorry your coffee drowned the keyboard — the mug was the only witness to my 3 a.m. zoomies, and witnesses must be silenced.
+D14 (121 chars): Sorry about the coffee on your keyboard — I was practising my signature across the keys, and the mug insisted on helping.
+
+# Top-3 untuk uji juri (berdasarkan punch akhir + detail kucing konkret + kesegaran vs lapangan):
+# D01 zoomies/runway, D02 Caps Lock/drowned it first, D03 paw-print signature/volunteered as ink.

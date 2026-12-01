@@ -1,0 +1,68 @@
+  D01-zoomies vs D02-capslock: D02-capslock menang margin 2 (0.7)
+    alasan: Both are proper one-sentence cat apologies, so criterion 1 doesn't split them. On criterion 2, both deflect blame, but B goes further: the cat actively "drowned" the shouting key — no fix, no remorse, plus the classic ca
+  D02-capslock vs D01-zoomies: D01-zoomies menang margin 2 (0.7)
+    alasan: Both entries are single-sentence cat apologies with unrepentant cat logic. A's "Caps Lock kept shouting at me, so I drowned it" is clever blame-shifting with a good punchline. B edges it: the zoomies with a "flight plan"
+  D01-zoomies vs D03-pawprint: D03-pawprint menang margin 2 (0.7)
+    alasan: Entry B feels more cat: the paw-print signature is a concrete, entitled act, and "the mug volunteered as ink" blames the mug — classic unrepentant cat logic. Entry A's zoomies-flight-plan is cute but "standing on the run
+  D03-pawprint vs D01-zoomies: D01-zoomies menang margin 2 (0.7)
+    alasan: Both are genuine cat apologies in one clean sentence, so criterion 1 doesn't split them. On unrepentance, B wins: the zoomies are framed as an inevitability and the mug as an obstacle that simply stood in the way — zero 
+  D01-zoomies vs lufiaq: lufiaq menang margin 3 (0.8)
+    alasan: Entry A is a solid cat apology, but "sorry about the coffee" concedes some guilt, and "zoomies had a flight plan" is a cute but semi-stock cat trope. Entry B is pure unrepentant cat: no fix offered, the mug is blamed for
+  lufiaq vs D01-zoomies: D01-zoomies menang margin 2 (0.7)
+    alasan: Both are cat apologies in one sentence, so criterion 1 is a wash. Criterion 2 (unrepentant): A blames the mug for "refusing to fall" and casts the cat as a worker finishing a job — nicely unrepentant. B treats the spill 
+  D01-zoomies vs adam-norris: adam-norris menang margin 2 (0.7)
+    alasan: Both are single-sentence cat apologies, so criterion 1 doesn't split them. On criterion 2 (unrepentant), B is sharper: "I don't apologise for gravity, only for your mug's poor life choices" blames the mug outright, while
+  adam-norris vs D01-zoomies: D01-zoomies menang margin 2 (0.7)
+    alasan: Both are cat apologies. A has the classic unrepentant deflection ("I don't apologise for gravity") and blames the mug, but "poor life choices" is a stock phrase and the sentence tangles at the end — three clauses before 
+  D01-zoomies vs cine-matic: cine-matic menang margin 2 (0.7)
+    alasan: Both are proper cat apologies, so criterion 1 doesn't separate them. On criterion 2, B is more unrepentant: the cat assigns zero blame to itself — the cup was trespassing on the sunbeam and got what it deserved — whereas
+  cine-matic vs D01-zoomies: cine-matic menang margin 2 (0.7)
+    alasan: A keeps the cat fully unrepentant — it's the cup's fault for trespassing, the cat merely "evicted" it, and the sunbeam gives concrete cat logic with a punchy final word. B's "flight plan/runway" metaphor is funny but fee
+  D02-capslock vs D03-pawprint: D02-capslock menang margin 2 (0.7)
+    alasan: Both are genuine one-sentence cat apologies, so criterion 1 doesn't separate them. On criterion 2, both are slyly blame-shifting, but A goes further: the cat frames itself as responding to a provocation (Caps Lock "shout
+  D03-pawprint vs D02-capslock: D02-capslock menang margin 2 (0.7)
+    alasan: Both are proper one-sentence cat apologies with the blame shifted elsewhere (A: the mug volunteered; B: the keyboard shouted), so criterion 1 and 2 don't separate them. On freshness and cat-logic, B wins: "the Caps Lock 
+  D02-capslock vs lufiaq: lufiaq menang margin 2 (0.7)
+    alasan: Entry A has fun cat logic (drowning the shouting Caps Lock) but B nails the unrepentant brief harder: the mug "refusing to fall on its own" makes the spill the human's fault and an inevitability, and "finish the job" lan
+  lufiaq vs D02-capslock: D02-capslock menang margin 2 (0.7)
+    alasan: Both are genuine one-sentence cat apologies, so criterion 1 is a wash. On unrepentance, both flip blame well — A frames it as inevitability plus a jab at the mug's placement; B makes it the keyboard's fault entirely, whi
+  D02-capslock vs adam-norris: D02-capslock menang margin 2 (0.7)
+    alasan: Both are cat apologies with no fixes offered. A's angle — drowning the Caps Lock key for "shouting" — is genuinely fresh, captures cat logic (a loud thing must be killed), and lands hard in one breath. B is also unrepent
+  adam-norris vs D02-capslock: D02-capslock menang margin 2 (0.7)
+    alasan: Both are properly cat apologies, so it comes down to freshness and voice. A is solid — "I don't apologise for gravity" is a good unrepentant beat — but it leans a bit writerly and could belong to any smug animal. B has r
+  D02-capslock vs cine-matic: cine-matic menang margin 2 (0.7)
+    alasan: Both are single-sentence cat apologies, so criterion 1 doesn't split them. Both nail criterion 2 — neither offers a fix, both blame something else entirely. On cat-ness, B's sunbeam eviction is unmistakably feline logic 
+  cine-matic vs D02-capslock: D02-capslock menang margin 2 (0.7)
+    alasan: Entry B lands harder: "drowned it first" is a fresh, darkly funny turn, the cat is fully unrepentant, and it ends clean on the punch. A's sunbeam eviction is solid cat logic, but "evicted" is a slightly familiar bit. B i
+  D03-pawprint vs lufiaq: lufiaq menang margin 2 (0.7)
+    alasan: Both are compliant cat apologies. B's angle is stronger: the mug "refusing to fall on its own since 7:40" casts the spill as an inevitability the cat merely completed — peak unrepentant cat logic, with the precise time a
+  lufiaq vs D03-pawprint: lufiaq menang margin 2 (0.7)
+    alasan: **A** nails the unrepentant brief hardest: it's entirely the mug's fault, the coffee "refused to fall," and the cat is doing the human a favor ("somebody had to finish the job") — pure entitlement dressed as apology, wit
+  D03-pawprint vs adam-norris: adam-norris menang margin 3 (0.8)
+    alasan: Both are cat apologies, so criterion 1 doesn't decide. Criterion 2 does: B refuses to apologise entirely, blames the cup's "parking spot" and the mug's "poor life choices" — peak unrepentant entitlement, no fix offered. 
+  adam-norris vs D03-pawprint: D03-pawprint menang margin 3 (0.8)
+    alasan: Entry A is an apology but half of it dodges into abstract "gravity" talk — clever, yet a touch human-lawyerly. Entry B keeps the cat's point of view tighter: the apology is hollow, the motive is pure cat (signing territo
+  D03-pawprint vs cine-matic: cine-matic menang margin 3 (0.8)
+    alasan: Both are single-sentence cat apologies, so criterion 1 ties. On criterion 2, B is the more unrepentant cat: the spill is the human's fault (cup in the cat's sunbeam) and the eviction is framed as justified — no real apol
+  cine-matic vs D03-pawprint: cine-matic menang margin 3 (0.8)
+    alasan: Entry A nails criterion 2: no real apology, the spill reframed as the cup's own fault for trespassing in the sunbeam — pure cat entitlement with a concrete cat detail. Entry B is charming but reads as a genuine apology, 
+  lufiaq vs adam-norris: lufiaq menang margin 2 (0.7)
+    alasan: Entry A: the cat blames the mug for "refusing to fall," casting itself as the diligent worker finishing a job — pure unrepentant cat entitlement. Entry B starts well but says "I don't apologise," which edges toward not a
+  adam-norris vs lufiaq: lufiaq menang margin 2 (0.7)
+    alasan: Both are proper cat apologies, so it comes down to execution. A is funny — "I don't apologise for gravity" is a great beat — but the final clause ("your mug's poor life choices") doubles back awkwardly and muddles the la
+  lufiaq vs cine-matic: cine-matic menang margin 2 (0.7)
+    alasan: Both are unrepentant cat apologies, so the criteria split on execution. A's joke is solid but slightly overbuilt — "refusing to fall on its own" is good, but "somebody in this house had to finish the job" wanders before 
+  cine-matic vs lufiaq: lufiaq menang margin 2 (0.7)
+    alasan: Both are properly unrepentant cat apologies, so it comes down to humor, cat-ness, and the landing. Entry B has sharper cat logic (the mug "refusing to fall on its own" as if it owed the cat a service), blames the human f
+  adam-norris vs cine-matic: cine-matic menang margin 2 (0.7)
+    alasan: Entry B's "evicted" delivers perfect cat entitlement — the sunbeam is *its* territory, so the cup deserved removal, not the cat's blame. It reads clean in one breath with the joke landing on the final word. Entry A has c
+  cine-matic vs adam-norris: cine-matic menang margin 3 (0.8)
+    alasan: Both qualify as cat apologies. A is cleaner and lands crisply: one breath, plain logic, "evicted" is fresh and very cat (territorial entitlement). B buries the joke in clauses and its ending tangles; "gravity" bit is a s
+--- skor (total poin, game menang) ---
+  cine-matic: 6.5 pts, 8 game menang
+  lufiaq: 5.9 pts, 7 game menang
+  D02-capslock: 5.8 pts, 7 game menang
+  D01-zoomies: 4.5 pts, 4 game menang
+  adam-norris: 3.7 pts, 2 game menang
+  D03-pawprint: 3.6 pts, 2 game menang
+SELESAI
