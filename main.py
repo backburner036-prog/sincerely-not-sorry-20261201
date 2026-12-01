@@ -1,29 +1,16 @@
-#!/usr/bin/env python3
-"""Entry for make.fun's "Sincerely Not Sorry: A Housecat's One-Line Apology" bounty.
+"""A housecat's one-line apology, saved as the bounty entry."""
 
-Writes one single-sentence apology from a housecat for knocking a full cup
-of coffee onto a keyboard to /output/entry.txt (1-200 UTF-8 characters).
-"""
-
-import os
+from pathlib import Path
 
 TEXT = "I'm sorry your coffee's in the keyboard — the Caps Lock key kept shouting at me, so I drowned it first."
-# One sentence, no trailing newline: the gate counts every character, so the
-# file must contain exactly TEXT and nothing else.
 
+assert 1 <= len(TEXT) <= 200, "keep the apology inside the one-line limit"
 
-def main():
-    assert 1 <= len(TEXT) <= 200, f"entry length {len(TEXT)} out of range 1-200"
-    assert TEXT.strip(), "entry must not be only whitespace"
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT)
-    with open("/output/entry.txt", encoding="utf-8") as f:
-        back = f.read()
-    assert back == TEXT, "read-back mismatch"
-    assert 1 <= len(back) <= 200
-    print(f"Wrote /output/entry.txt ({len(back)} chars): {back}")
+entry = Path("/output/entry.txt")
+entry.parent.mkdir(parents=True, exist_ok=True)
+entry.write_text(TEXT, encoding="utf-8")
 
+saved = entry.read_text(encoding="utf-8")
+assert saved == TEXT, "the saved line is not what the cat said"
 
-if __name__ == "__main__":
-    main()
+print(f"entry written: {len(TEXT)} characters")
